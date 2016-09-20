@@ -1,4 +1,4 @@
-* [Subtyping, Set Theory and Well-Definedness](Subtyping, Set Theory and Well-Definedness)
+* [Subtyping, Set Theory and Well-Definedness](Subtyping,-Set-Theory-and-Well-Definedness)
 * Build System
 * Test Suite
 * GUI
