@@ -5,6 +5,7 @@
 * Design Documentation
 * User Manual
 * [Latex Syntax](../blob/master/syntax.txt)
+* [Open Sourcing Literate Unit-B](Open Sourcing Literate Unit-B)
 
 ## Simon
 
