@@ -22,6 +22,7 @@ A list of projects/tasks is available [here](Projects).
 
 ## Guides
 
+* [Moving a subdirectory to a new git repo](Moving-a-subdirectory-to-a-new-git-repo)
 * [Creating new packages](Creating-new-packages)
 * [Making GHCi faster](http://chrisdone.com/posts/making-ghci-fast) (by enabling incremental compilations)
 * [A Gentle Introduction to Monad Transformers](https://github.com/kqr/gists/blob/master/articles/gentle-introduction-monad-transformers.md)
