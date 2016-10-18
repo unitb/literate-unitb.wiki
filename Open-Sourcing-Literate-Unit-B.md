@@ -16,6 +16,11 @@ Put the following libraries up on hackage:
 
 This way, we're reducing the list of packages fetched on github directly in many packages
 
+# What is needed before putting a library on Hackage
+
+* Make sure that a better library does not exist
+* Make sure that all the packages it depends on are on Hackage
+
 # Status
 
 Todo: put in a table and write the status of the test suite and documentation
