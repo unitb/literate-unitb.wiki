@@ -14,6 +14,8 @@
   * cabal init
   * add a description and synopsis
   * add a repository
+  * add README.md to cabal file
+  * make sure LICENSE and Setup.hs are created
   * before committing, 
       * call "cabal check"
 * create stack.yaml file
