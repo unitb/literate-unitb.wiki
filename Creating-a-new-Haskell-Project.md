@@ -3,7 +3,7 @@
 ### Files to Create
 
 * README.md
-  * badges
+  * badges (for AppVeyor badge, you have to get it generated on the AppVeyor Setting tab of the project)
   * description
 * .travis.yml file
   * if z3 is needed, copy the one from literate-unitb
