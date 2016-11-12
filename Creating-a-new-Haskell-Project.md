@@ -15,9 +15,10 @@
   * add a description and synopsis
   * add a repository
   * add README.md to cabal file
-  * make sure LICENSE and Setup.hs are created
   * before committing, 
       * call "cabal check"
+* LICENSE (should be produced by cabal init)
+* Setup.hs (should be produced by cabal init)
 * create stack.yaml file
   * call "stack build --haddock --no-haddock-deps" before committing
 * copy travis_long.hs if the build if some libraries take a long time to install
