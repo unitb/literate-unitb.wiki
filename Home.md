@@ -6,6 +6,10 @@
 
 A list of projects/tasks is available [here](Projects).
 
+## Haskell Package Checklist
+
+[Haskell Package Checklist](Haskell Package Checklist)
+
 ## YouTube videos about Haskell
 
 * How to Define Data Types
