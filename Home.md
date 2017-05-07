@@ -24,6 +24,10 @@ A list of projects/tasks is available [here](Projects).
 * Monad Transformers https://www.youtube.com/watch?v=pzouxmWiemg
 * Next Level MTL https://www.youtube.com/watch?v=GZPup5Iuaqw
 
+## Papers on Haskell
+
+* [Monad Transformers Step by Step](https://page.mi.fu-berlin.de/scravy/realworldhaskell/materialien/monad-transformers-step-by-step.pdf)
+
 ## Guides
 
 * [Moving a subdirectory to a new git repo](Moving-a-subdirectory-to-a-new-git-repo)
